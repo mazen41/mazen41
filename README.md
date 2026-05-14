@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hi, I'm [Your Name]</h1>
+<h1 align="center">👋 Hi, I'm [Mazen Hossny]</h1>
 
 <p align="center">
   🚀 Full-Stack Developer &nbsp;·&nbsp; React · Next.js · Laravel &nbsp;·&nbsp; Building for the web, one feature at a time
