@@ -1,26 +1,26 @@
-<h1 align="center">👋 Hi, I'm [Mazen Hossny]</h1>
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Mazen+Hossny+%F0%9F%91%8B;Full-Stack+Developer;Laravel+%C2%B7+Next.js+%C2%B7+Flutter;Building+real+products+that+ship" alt="Typing SVG" />
+</h1>
 
 <p align="center">
-  🚀 Full-Stack Developer &nbsp;·&nbsp; React · Next.js · Laravel &nbsp;·&nbsp; Building for the web, one feature at a time
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/yourhandle"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://yourportfolio.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" /></a>
-  <a href="mailto:your@email.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://twitter.com/yourhandle"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/mazen-hossny"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:mazenhossny41@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/mazen41/portfolio"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=mazen41&style=flat-square&color=6366f1" alt="profile views" />
 </p>
 
 ---
 
 ### 🧑‍💻 About Me
 
-I'm a Full-Stack Developer who loves building clean, scalable web products — from pixel-perfect frontends to robust Laravel APIs. Currently levelling up in **Cloud & DevOps** and exploring **Mobile Development** on the side.
+I'm a **Full-Stack Developer** with hands-on experience building production-grade systems across hospitality, HR, e-commerce, logistics, and SaaS — from pixel-perfect frontends to robust Laravel APIs and Flutter mobile apps.
 
-- 🔭 Working on: SaaS products and dev tools that solve real problems
-- 🌱 Learning: AWS · Kubernetes · React Native
-- 🎵 Fuelled by: good music playlists and the occasional non-fiction deep dive
-- 💬 Ask me about: Next.js, Laravel architecture, or full-stack project setup
+- 🏨 Built a **complete Hotel Management System** with Nobeds channel manager integration
+- 🤖 Developed a **WhatsApp SaaS platform** (Ovoo/AutoReply) with CRM, campaigns, and multi-device sessions
+- 👥 Shipped a full **HR & Payroll ERP** in PHP with fingerprint device integration
+- 📦 Delivered a **multi-portal order & shipping system** with RBAC, coupons, and customer portal
+- 📱 Published a **Flutter mobile app** (Mersal) with Arabic RTL support to the Play Store
+- 💬 Ask me about: **Laravel architecture, Next.js, multi-tenant SaaS, or Arabic RTL apps**
 
 ---
 
@@ -32,82 +32,62 @@ I'm a Full-Stack Developer who loves building clean, scalable web products — f
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
 **Backend**
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 
 **Tools & Infrastructure**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 ---
 
-### 🌱 Currently Learning
+### 🚀 Featured Projects
 
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-
----
-
-### 🚀 Standout Projects
-
-#### 🌐 [Your SaaS Project Name](https://github.com/yourhandle/project)
-> A full-stack SaaS web application built with **Next.js** and **Laravel** — [brief description of what problem it solves and who it's for].
-
-`Next.js` `Laravel` `PostgreSQL` `Docker` `SaaS`
-
----
-
-#### ⚡ [Your CLI / Dev Tool Name](https://github.com/yourhandle/cli-tool)
-> A developer productivity tool that [what it does] — built to scratch my own itch and open-sourced for the community.
-
-`CLI` `PHP / Node` `Open Source` `Dev Tool`
+| Project | Description | Stack |
+|---------|-------------|-------|
+| [🏨 Hotel Management System](https://github.com/mazen41/hotel_system) | Full hotel system with Nobeds channel manager integration, POS, and multi-language support | Next.js · TypeScript · Tailwind |
+| [🤖 AutoReply Platform](https://github.com/mazen41/autoreply-backend) | WhatsApp SaaS with CRM, campaigns, inbox, and team management | Laravel · Next.js · MySQL |
+| [👥 HR & Payroll ERP](https://github.com/mazen41/hr_system) | Complete HR system: payroll, leaves, attendance, fingerprint, ESS portal | PHP · MySQL · Bootstrap |
+| [📦 Yaman Order System](https://github.com/mazen41/yaman) | Order & shipping management with courier portal, coupons, RBAC | PHP · MySQL · Tailwind |
+| [🚗 Cars Management](https://github.com/mazen41/cars-managment) | Fleet management system with PDF reporting | Laravel · React |
+| [📱 Mersal Flutter App](https://github.com/mazen41/ovowpp-flutter) | WhatsApp companion mobile app with Arabic RTL support | Flutter · Dart |
 
 ---
 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOURUSERNAME&show_icons=true&theme=default&hide_border=true&count_private=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOURUSERNAME&layout=compact&hide_border=true&theme=default" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mazen41&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mazen41&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" height="160" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOURUSERNAME&theme=default&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=mazen41&theme=tokyonight&hide_border=true" />
 </p>
-
----
-
-### 🎵 Beyond the Code
-
-- 🎵 Music is always on when I'm coding — mostly [your genre, e.g. lo-fi / indie / jazz]
-- 📚 Currently reading: *[Book Title]* — I love anything on [tech / history / psychology / etc.]
-- 🌍 [Optional: travel, gym, anything else you want to add]
-
-> *"Always open to a good book recommendation or a niche Spotify rabbit hole."*
 
 ---
 
 ### 🤝 Let's Connect
 
-If you're building something interesting or just want to talk tech, feel free to reach out!
+Open to full-stack roles, freelance projects, or just a good tech conversation.
 
 <p align="center">
-  <a href="https://linkedin.com/in/yourhandle"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/mazen-hossny"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   &nbsp;
-  <a href="mailto:your@email.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:mazenhossny41@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
 
 <p align="center">
-  <sub>⚡ Fun fact: I debug with music on and read with music off.</sub>
+  <sub>⚡ I write code in Arabic time zones but ship in any timezone.</sub>
 </p>
