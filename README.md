@@ -1,30 +1,31 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Mazen+Hossny+%F0%9F%91%8B;Full-Stack+Developer;Laravel+%C2%B7+Next.js+%C2%B7+Flutter;Building+real+products+that+ship" alt="Typing SVG" />
-</h1>
+<h1 align="center">Mazen Hossny</h1>
 
 <p align="center">
-  <a href="https://linkedin.com/in/mazen-hossny"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:mazenhossny41@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/mazen41/portfolio"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=mazen41&style=flat-square&color=6366f1" alt="profile views" />
+  Full-stack developer: Laravel, Next.js, React, Flutter<br/>
+  Cairo, Egypt (UTC+2) &middot; Open to freelance and contract work
+</p>
+
+<p align="center">
+  <a href="https://mazendev.nazbiz.io"><img src="https://img.shields.io/badge/Portfolio-mazendev.nazbiz.io-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/mazen-hossny-54a8a02b7"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mazen.hossny.121@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
-### 🧑‍💻 About Me
+### What I do
 
-I'm a **Full-Stack Developer** with hands-on experience building production-grade systems across hospitality, HR, e-commerce, logistics, and SaaS — from pixel-perfect frontends to robust Laravel APIs and Flutter mobile apps.
+I build web products end to end: Laravel and Node APIs, Next.js and React frontends, admin dashboards, multi-tenant SaaS, payments, and Flutter apps.
 
-- 🏨 Built a **complete Hotel Management System** with Nobeds channel manager integration
-- 🤖 Developed a **WhatsApp SaaS platform** (Ovoo/AutoReply) with CRM, campaigns, and multi-device sessions
-- 👥 Shipped a full **HR & Payroll ERP** in PHP with fingerprint device integration
-- 📦 Delivered a **multi-portal order & shipping system** with RBAC, coupons, and customer portal
-- 📱 Published a **Flutter mobile app** (Mersal) with Arabic RTL support to the Play Store
-- 💬 Ask me about: **Laravel architecture, Next.js, multi-tenant SaaS, or Arabic RTL apps**
+Six years of it has been business software rather than demos: hotel operations with OTA channel sync, HR and payroll with fingerprint devices, order and shipping management, and WhatsApp automation platforms. I work in Arabic and English, and I build Arabic RTL interfaces properly.
+
+I'm currently building **Nazeer Business** ([nazbiz.io](https://nazbiz.io)), a Salla app for WhatsApp auto-reply and campaign automation.
+
+**How I fit into a team:** a defined slice of a larger product, overflow development when a deadline is close, or a full build from database schema to handover.
 
 ---
 
-### 🛠️ Tech Stack
+### Stack
 
 **Frontend**
 
@@ -32,7 +33,6 @@ I'm a **Full-Stack Developer** with hands-on experience building production-grad
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
 **Backend**
 
@@ -41,53 +41,46 @@ I'm a **Full-Stack Developer** with hands-on experience building production-grad
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**Tools & Infrastructure**
+**Mobile and tools**
 
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 ---
 
-### 🚀 Featured Projects
+### Selected work
 
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [🏨 Hotel Management System](https://github.com/mazen41/hotel_system) | Full hotel system with Nobeds channel manager integration, POS, and multi-language support | Next.js · TypeScript · Tailwind |
-| [🤖 AutoReply Platform](https://github.com/mazen41/autoreply-backend) | WhatsApp SaaS with CRM, campaigns, inbox, and team management | Laravel · Next.js · MySQL |
-| [👥 HR & Payroll ERP](https://github.com/mazen41/hr_system) | Complete HR system: payroll, leaves, attendance, fingerprint, ESS portal | PHP · MySQL · Bootstrap |
-| [📦 Yaman Order System](https://github.com/mazen41/yaman) | Order & shipping management with courier portal, coupons, RBAC | PHP · MySQL · Tailwind |
-| [🚗 Cars Management](https://github.com/mazen41/cars-managment) | Fleet management system with PDF reporting | Laravel · React |
-| [📱 Mersal Flutter App](https://github.com/mazen41/ovowpp-flutter) | WhatsApp companion mobile app with Arabic RTL support | Flutter · Dart |
+| Project | What it does | Stack |
+|---------|--------------|-------|
+| [Hotel Management System](https://github.com/mazen41/hotel_system) | Rooms, reservations, OTA channel sync through Nobeds, POS billing, Arabic and English | Next.js 15, TypeScript, Tailwind |
+| [AutoReply](https://github.com/mazen41/autoreply-backend) | WhatsApp SaaS: shared inbox, CRM, broadcast campaigns, team assignment, analytics | Laravel, Next.js, MySQL |
+| [Yaman](https://github.com/mazen41/yaman) | Order and shipping management with customer, sender and courier portals, RBAC, invoices | PHP, MySQL, Tailwind |
+| [HR and Payroll](https://github.com/mazen41/hr_system) | Employees, payroll, leaves, attendance, fingerprint devices, employee self-service | PHP, MySQL |
+| [Lucky7](https://github.com/mazen41/lucky7) | Restaurant and hotel table management POS with split-table billing | Laravel, React |
+| [AI-SASS](https://github.com/mazen41/AI-SASS) | Turns written stories into narrated multi-scene videos with character consistency | Laravel, Fal.ai |
+| [Mersal](https://github.com/mazen41/ovowpp-flutter) | WhatsApp companion app: chat, media, agent forms, full Arabic RTL | Flutter, Dart |
 
 ---
 
-### 📊 GitHub Stats
+### GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mazen41&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mazen41&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" height="160" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mazen41&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mazen41&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="160" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mazen41&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" height="160" alt="Top languages" />
 </p>
 
 ---
 
-### 🤝 Let's Connect
+### Get in touch
 
-Open to full-stack roles, freelance projects, or just a good tech conversation.
+- Portfolio: https://mazendev.nazbiz.io
+- LinkedIn: https://www.linkedin.com/in/mazen-hossny-54a8a02b7
+- Email: mazen.hossny.121@gmail.com
 
-<p align="center">
-  <a href="https://linkedin.com/in/mazen-hossny"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  &nbsp;
-  <a href="mailto:mazenhossny41@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
----
+Based in Cairo, Egypt (UTC+2). I overlap comfortably with European and Gulf working hours.
 
 <p align="center">
-  <sub>⚡ I write code in Arabic time zones but ship in any timezone.</sub>
+  <img src="https://komarev.com/ghpvc/?username=mazen41&style=flat-square&color=6366f1" alt="profile views" />
 </p>
